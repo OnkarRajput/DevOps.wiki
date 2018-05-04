@@ -9,8 +9,10 @@
 ## puppet Server Side 
 # sudo nano /etc/hosts
 
-192.168.122.200 puppet-server    
+192.168.122.200 puppet-server  
+  
 192.168.122.199 puppet-agent1
+
 192.168.122.45 puppet-agent2
 
 
