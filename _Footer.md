@@ -20,23 +20,11 @@
 
 
 # ubuntu@ubuntu:~$ wget https://apt.puppetlabs.com/puppetlabs-release-pc1-xenial.deb
---2018-05-04 12:27:08--  https://apt.puppetlabs.com/puppetlabs-release-pc1-xenial.deb
-Resolving apt.puppetlabs.com (apt.puppetlabs.com)... 13.33.170.126, 13.33.170.5, 13.33.170.27, ...
-Connecting to apt.puppetlabs.com (apt.puppetlabs.com)|13.33.170.126|:443... failed: No route to host.
-Connecting to apt.puppetlabs.com (apt.puppetlabs.com)|13.33.170.5|:443... connected.
-HTTP request sent, awaiting response... 200 OK
-Length: 13662 (13K) [application/x-debian-package]
-Saving to: ‘puppetlabs-release-pc1-xenial.deb’
 
-puppetlabs-release-pc1-xenial.deb   100%[==================================================================>]  13.34K  --.-KB/s    in 0s      
-
-2018-05-04 12:27:10 (106 MB/s) - ‘puppetlabs-release-pc1-xenial.deb’ saved [13662/13662]
 
 # ubuntu@ubuntu:~$ sudo dpkg -i puppetlabs-release-pc1-xenial.deb
 
 
-done.
-done.
 
 # ubuntu@ubuntu:~$ sudo vim /etc/hosts
 # ubuntu@ubuntu:~$ sudo vim /etc/default/puppetserver
@@ -103,7 +91,9 @@ ubuntu@ubuntu:~$ sudo apt-get install puppet-agent -y
 
 [main]
 certname = puppet-agent1
+
 server = puppet-server
+
 environment = production
 
 
