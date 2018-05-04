@@ -382,6 +382,9 @@ done.
 
 # ubuntu@ubuntu:~$ sudo vim /etc/hosts
 # ubuntu@ubuntu:~$ sudo vim /etc/default/puppetserver
+#JAVA_ARGS="-Xms2g -Xmx2g -XX:MaxPermSize=256m" 
+JAVA_ARGS="-Xms512m -Xmx512m" 
+
 # ubuntu@ubuntu:~$ sudo systemctl start puppetserver
 # ubuntu@ubuntu:~$ sudo systemctl enable puppetserver
 Synchronizing state of puppetserver.service with SysV init with /lib/systemd/systemd-sysv-install...
@@ -406,7 +409,9 @@ lines 1-9/9 (END)
 
  
 192.168.122.199 puppet-agent1
+
 192.168.122.45 puppet-agent2
+
 192.168.122.200 puppet-server   
 
 # Install Puppet
