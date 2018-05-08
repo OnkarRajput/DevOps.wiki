@@ -184,7 +184,7 @@ Notice: Applied catalog in 54.27 seconds
 
 
 
-
+http://gokuanswers.blogspot.in/2017/02/puppet-4-installation-on-ubuntu-1604.html
 
 
 
